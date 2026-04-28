@@ -1,8 +1,5 @@
 import api from './axios'
-
-// In dev (Vite proxy): '' (relative) — requests go through Vite to backend
-// In prod: VITE_API_URL
-const BASE = import.meta.env.VITE_API_URL || ''
+import { withApiBase } from '../lib/apiBaseUrl'
 
 export const chatApi = {
   createSession:  (siteUrl, domain, intent) => api.post('/chat/sessions', {
@@ -23,7 +20,7 @@ export const chatApi = {
 
     let res
     try {
-      res = await fetch(`${BASE}/chat/message`, {
+      res = await fetch(withApiBase('/chat/message'), {
         method:      'POST',
         credentials: 'include',
         headers:     { 'Content-Type': 'application/json' },

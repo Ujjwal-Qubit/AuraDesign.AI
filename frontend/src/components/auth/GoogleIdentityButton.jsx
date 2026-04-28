@@ -35,18 +35,30 @@ export default function GoogleIdentityButton({
   className = '',
 }) {
   const buttonRef = useRef(null)
+  const initializedRef = useRef(false)
+  const onSuccessRef = useRef(onSuccess)
+  const onErrorRef = useRef(onError)
   const [loading, setLoading] = useState(false)
   const [error, setError] = useState('')
 
   useEffect(() => {
+    onSuccessRef.current = onSuccess
+    onErrorRef.current = onError
+  }, [onSuccess, onError])
+
+  useEffect(() => {
     let cancelled = false
+
+    if (initializedRef.current) return () => {
+      cancelled = true
+    }
 
     const init = async () => {
       const clientId = import.meta.env.VITE_GOOGLE_CLIENT_ID
       if (!clientId) {
         const msg = 'Missing Google client id. Set VITE_GOOGLE_CLIENT_ID in frontend .env.'
         setError(msg)
-        onError?.(msg)
+        onErrorRef.current?.(msg)
         return
       }
 
@@ -58,6 +70,7 @@ export default function GoogleIdentityButton({
           throw new Error('Google Identity Services not available')
         }
 
+        initializedRef.current = true
         window.google.accounts.id.initialize({
           client_id: clientId,
           ux_mode: 'popup',
@@ -65,7 +78,7 @@ export default function GoogleIdentityButton({
             if (!response?.credential) {
               const msg = 'Google did not return a credential token'
               setError(msg)
-              onError?.(msg)
+              onErrorRef.current?.(msg)
               return
             }
 
@@ -84,11 +97,11 @@ export default function GoogleIdentityButton({
                 throw new Error(data?.error || 'Google authentication failed')
               }
 
-              onSuccess?.(data?.data?.user ?? null, data)
+              onSuccessRef.current?.(data?.data?.user ?? null, data)
             } catch (err) {
               const msg = err?.message || 'Google authentication failed'
               setError(msg)
-              onError?.(msg)
+              onErrorRef.current?.(msg)
             } finally {
               setLoading(false)
             }
@@ -108,7 +121,7 @@ export default function GoogleIdentityButton({
       } catch (err) {
         const msg = err?.message || 'Failed to initialize Google login'
         setError(msg)
-        onError?.(msg)
+        onErrorRef.current?.(msg)
       }
     }
 
@@ -118,7 +131,7 @@ export default function GoogleIdentityButton({
       cancelled = true
       if (buttonRef.current) buttonRef.current.innerHTML = ''
     }
-  }, [onSuccess, onError, text, theme, size, shape, width])
+  }, [text, theme, size, shape, width])
 
   return (
     <div className={className}>
