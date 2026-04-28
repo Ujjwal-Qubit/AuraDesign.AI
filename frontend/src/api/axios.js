@@ -1,8 +1,9 @@
 import axios from 'axios'
+import { getApiBaseUrl } from '../lib/apiBaseUrl'
 
 // In dev: Vite proxies /auth, /chat, etc. → localhost:3002
 // In prod: VITE_API_URL points to the deployed backend
-const baseURL = import.meta.env.VITE_API_URL || ''
+const baseURL = getApiBaseUrl()
 
 const api = axios.create({
   baseURL,

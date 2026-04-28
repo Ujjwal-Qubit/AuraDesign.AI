@@ -5,8 +5,7 @@ import { useParams } from 'react-router-dom'
 import { motion, AnimatePresence } from 'framer-motion'
 import { MousePointer2, CheckCircle2, Loader2, AlertCircle, X } from 'lucide-react'
 import axios from 'axios'
-
-const BASE = import.meta.env.VITE_API_URL || ''
+import { withApiBase } from '../lib/apiBaseUrl'
 
 export default function SurveyPage() {
   const { token } = useParams()
@@ -85,7 +84,7 @@ export default function SurveyPage() {
 
   const screenshotUrl = survey.screenshot_url?.startsWith('http')
     ? survey.screenshot_url
-    : `${BASE || 'http://localhost:3002'}${survey.screenshot_url}`
+    : withApiBase(survey.screenshot_url)
 
   return (
     <div className="min-h-screen bg-gray-950 text-white">

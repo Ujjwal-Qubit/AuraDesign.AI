@@ -6,6 +6,7 @@ import {
   Copy, Check, BarChart2, ChevronRight, X, Layers,
   Users, ExternalLink, Sparkles, MessageSquare
 } from 'lucide-react'
+import { withApiBase } from '../../lib/apiBaseUrl'
 import { heatmapApi } from '../../api/heatmap.api'
 import { useAuthStore } from '../../store/authStore'
 import { useChatStore } from '../../store/chatStore'
@@ -291,7 +292,7 @@ function SurveyDetail({ survey, results, onCopy, copied, onCompute, computing, o
             {survey.screenshot_url ? (
               <div className="relative inline-block w-full">
                 <img
-                  src={survey.screenshot_url.startsWith('http') ? survey.screenshot_url : `http://localhost:3002${survey.screenshot_url}`}
+                  src={survey.screenshot_url.startsWith('http') ? survey.screenshot_url : withApiBase(survey.screenshot_url)}
                   alt="Page screenshot" className="w-full" />
                 {hm?.grid_data && (
                   <div className="absolute inset-0 pointer-events-none"

@@ -1,4 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
+import { withApiBase } from '../../lib/apiBaseUrl'
 
 const GIS_SCRIPT_SRC = 'https://accounts.google.com/gsi/client'
 
@@ -71,8 +72,7 @@ export default function GoogleIdentityButton({
             setError('')
             setLoading(true)
             try {
-              const apiBase = import.meta.env.VITE_API_URL || 'http://localhost:3003'
-              const res = await fetch(`${apiBase}/auth/google`, {
+              const res = await fetch(withApiBase('/auth/google'), {
                 method: 'POST',
                 headers: { 'Content-Type': 'application/json' },
                 credentials: 'include',
