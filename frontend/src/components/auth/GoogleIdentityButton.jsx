@@ -70,8 +70,12 @@ export default function GoogleIdentityButton({
           throw new Error('Google Identity Services not available')
         }
 
-        initializedRef.current = true
-        window.google.accounts.id.initialize({
+        // Initialize GIS once per page. Multiple component instances should
+        // only call `renderButton` and not re-initialize the library which
+        // causes duplicate-initialize warnings and can break popup messaging.
+        if (!window.__aura_gis_initialized) {
+          window.__aura_gis_initialized = true
+          window.google.accounts.id.initialize({
           client_id: clientId,
           ux_mode: 'popup',
           callback: async (response) => {
@@ -106,10 +110,13 @@ export default function GoogleIdentityButton({
               setLoading(false)
             }
           },
-        })
+          })
+        }
 
         if (buttonRef.current) {
           buttonRef.current.innerHTML = ''
+          // Always render a button for this instance — renderButton is
+          // safe to call multiple times as long as initialize was called once.
           window.google.accounts.id.renderButton(buttonRef.current, {
             theme,
             size,
