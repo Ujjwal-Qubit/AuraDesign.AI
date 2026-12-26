@@ -18,7 +18,7 @@ function BodyClassManager() {
       document.documentElement.style.overflow = ''
     }
   }, [pathname])
-  return null
+  return null 
 }
 
 function ProtectedRoute({ children }) {

@@ -24,21 +24,32 @@ And while all this is happening, real users are clicking through your heatmap su
 
 ### Promotion Video
 
-<video src="./assets/showcase/auradesign-showcase.mp4" controls width="100%"></video>
+[![AuraDesign.AI Showcase Preview](./assets/showcase/auradesign-showcase.gif)](./assets/showcase/auradesign-showcase.mp4)
 
-> [Watch / Download the 87-second Showcase Video (1080p MP4)](./assets/showcase/auradesign-showcase.mp4)
+> Click the preview above or [watch / download the full 87-second 1080p MP4](./assets/showcase/auradesign-showcase.mp4).
 
 ### Screenshots
 
-| Scene | Preview |
-|---|---|
-| **Product Reveal** | ![Product Reveal](./assets/showcase/frame-400.png) |
-| **Intelligent Analysis** | ![Intelligent Analysis](./assets/showcase/frame-720.png) |
-| **Benchmark Intelligence** | ![Benchmark Intelligence](./assets/showcase/frame-1120.png) |
-| **Heatmap Studio** | ![Heatmap Studio](./assets/showcase/frame-1550.png) |
-| **AI Insights & Implementation** | ![AI Insights](./assets/showcase/frame-1800.png) |
-| **Vibe-Coding Prompt Studio** | ![Vibe-Coding Prompt](./assets/showcase/frame-2050.png) |
-| **The Complete Loop** | ![The Complete Loop](./assets/showcase/frame-2280.png) |
+#### Product Reveal
+![Product Reveal](./assets/showcase/frame-400.png)
+
+#### Intelligent Analysis
+![Intelligent Analysis](./assets/showcase/frame-720.png)
+
+#### Benchmark Intelligence
+![Benchmark Intelligence](./assets/showcase/frame-1120.png)
+
+#### Heatmap Studio
+![Heatmap Studio](./assets/showcase/frame-1550.png)
+
+#### AI Insights & Implementation
+![AI Insights](./assets/showcase/frame-1800.png)
+
+#### Vibe-Coding Prompt Studio
+![Vibe-Coding Prompt](./assets/showcase/frame-2050.png)
+
+#### The Complete Loop
+![The Complete Loop](./assets/showcase/frame-2280.png)
 
 ---
 
