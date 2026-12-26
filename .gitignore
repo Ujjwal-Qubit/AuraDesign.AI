@@ -43,9 +43,65 @@ Thumbs.db
 # ── Testing / Coverage ────────────────────────────────────────
 coverage/
 .nyc_output/
+__tests__/
+*.test.js
+*.test.jsx
+*.test.ts
+*.test.tsx
+*.spec.js
+*.spec.jsx
+*.spec.ts
+*.spec.tsx
+test-*.js
+backend/test-db.js
+backend/scripts/test-*.js
+
+# ── Prompt files ──────────────────────────────────────────────
+prompts/
+*.prompt
+*prompt*.txt
+*prompt*.md
+PROMPTS.md
+
+# ── Reports & audits ──────────────────────────────────────────
+reports/
+audit.json
+*-audit.json
+report*.json
+report*.html
+*-report.*
+lighthouse-*
+*.lcov
+
+# ── Graphify ──────────────────────────────────────────────────
+graphify-out/
+.graphify/
+
+# ── Temp / scratch folders & dumps ────────────────────────────
+_frontendui_temp/
+*_temp/
+*_tmp/
+tmp/
+temp/
+server_error*.txt
+server_final_status*.txt
+frontend_ui_files.txt
+landing.txt
+src_files.txt
+*.bak
+*.orig
+
+# ── Unused showcase media (keep auradesign-showcase.gif) ──────
+assets/showcase/*.mp4
+assets/showcase/frame-*.png
 
 # ── Remotion showcase project ──────────────────────────────────
 remotion-showcase/
+
+# ── AI coding tool local state ────────────────────────────────
+.claude/
+.cursor/
+.windsurf/
 
 # ── Misc ──────────────────────────────────────────────────────
 *.local
