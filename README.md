@@ -26,7 +26,6 @@ And while all this is happening, real users are clicking through your heatmap su
 
 [![AuraDesign.AI Showcase Preview](./assets/showcase/auradesign-showcase.gif)](./assets/showcase/auradesign-showcase.mp4)
 
-> Click the preview above or [watch / download the full 87-second 1080p MP4](./assets/showcase/auradesign-showcase.mp4).
 
 ### Screenshots
 
