@@ -39,6 +39,7 @@ flowchart LR
 
 ## Features
 
+<<<<<<< HEAD
 | Feature | Description |
 | :--- | :--- |
 | **AI UX Consultant** | Streaming chat powered by Llama 4 (Groq) with Gemini fallback. Automatically aware of your scraped pages, heatmap metrics, brand docs, and conversation history. |
@@ -47,6 +48,48 @@ flowchart LR
 | **Benchmark Recommendations** | Compares any URL against top industry benchmarks and generates Before/After change cards tagged with design laws and sources. |
 | **Vibe-Coding Prompt** | Select multiple approved cards to generate a single copy-paste prompt ready for Cursor, Copilot, or any AI coding tool. |
 | **Benchmark RAG** | Vector search over curated benchmark sites using Pinecone, with automatic fallback to Supabase when the index is empty. |
+=======
+### Promotion Video
+
+[![AuraDesign.AI Showcase Preview](./assets/showcase/auradesign-showcase.gif)](./assets/showcase/auradesign-showcase.mp4)
+
+
+### Screenshots
+
+#### Product Reveal
+![Product Reveal](./assets/showcase/frame-400.png)
+
+#### Intelligent Analysis
+![Intelligent Analysis](./assets/showcase/frame-720.png)
+
+#### Benchmark Intelligence
+![Benchmark Intelligence](./assets/showcase/frame-1120.png)
+
+#### Heatmap Studio
+![Heatmap Studio](./assets/showcase/frame-1550.png)
+
+#### AI Insights & Implementation
+![AI Insights](./assets/showcase/frame-1800.png)
+
+#### Vibe-Coding Prompt Studio
+![Vibe-Coding Prompt](./assets/showcase/frame-2050.png)
+
+#### The Complete Loop
+![The Complete Loop](./assets/showcase/frame-2280.png)
+
+---
+
+## Feature Overview
+
+| Feature | What it does |
+|---|---|
+| **AI Chatbot** | Streaming UX consultant. Knows your site, scraped pages, heatmap data, and full conversation history. Powered by Llama 4 (Groq, free) with Gemini fallback. |
+| **Heatmap Studio** | Takes full-page screenshots, generates shareable survey links, collects click data from real users, auto-computes attention heatmaps at 5/10/20 responses. |
+| **Insight Engine** | Auto-generates UX finding cards from heatmap + page data. Severity-ranked (Critical/High/Medium/Low). One-click to discuss in chat. |
+| **Recommendations** | Compares any website against top industry benchmarks using AI. Generates approve/reject change cards with Before/After, design law, and benchmark source. Approve → instant chat session with implementation prompt. |
+| **Vibe-Coding Prompt** | Select multiple approved cards → generate one copy-paste prompt for Cursor/Copilot/any AI coding tool. |
+| **Benchmark RAG** | Pinecone vector search over curated benchmark sites. Falls back to Supabase DB if Pinecone index is empty. |
+>>>>>>> 490cd7aad72c7fc205eef53b0ebd106487316d06
 
 ---
 
